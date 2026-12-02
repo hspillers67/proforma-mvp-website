@@ -96,14 +96,14 @@ export default function AboutPage() {
         </section>
 
         {/* Meet Holly */}
-        <section className="py-20 md:py-28 bg-white">
+        <section className="py-14 md:py-20 bg-white">
           <div className="container mx-auto px-6">
             <div className="grid grid-cols-1 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-10 md:gap-16 items-center max-w-5xl">
-              <div className="mx-auto w-full max-w-[280px] md:max-w-[420px]">
+              <div className="mx-auto w-full max-w-[240px] md:max-w-[340px]">
                 <img
                   src={holly480}
                   srcSet={`${holly480} 480w, ${holly960} 960w`}
-                  sizes="(min-width: 768px) 420px, 280px"
+                  sizes="(min-width: 768px) 340px, 240px"
                   width={480}
                   height={593}
                   alt="Holly Spillers, owner of Proforma MVP Marketing"
@@ -128,7 +128,7 @@ export default function AboutPage() {
         </section>
 
         {/* Why work with us (moved from the homepage "Process" section) */}
-        <section className="py-20 md:py-28 bg-background">
+        <section className="py-14 md:py-20 bg-background">
           <div className="max-w-screen-2xl mx-auto px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
               <div>
@@ -172,7 +172,7 @@ export default function AboutPage() {
         </section>
 
         {/* Who we work with */}
-        <section className="py-20 md:py-28 bg-white">
+        <section className="py-14 md:py-20 bg-white">
           <div className="container mx-auto px-6">
             <div className="max-w-3xl">
               <h2 className="text-3xl md:text-4xl font-bold text-primary mb-6 leading-tight">Who we work with</h2>
@@ -192,7 +192,7 @@ export default function AboutPage() {
         </section>
 
         {/* Quick facts */}
-        <section className="py-20 md:py-28 bg-background">
+        <section className="py-14 md:py-20 bg-background">
           <div className="container mx-auto px-6">
             <div className="max-w-3xl">
               <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8 leading-tight">Quick facts</h2>
