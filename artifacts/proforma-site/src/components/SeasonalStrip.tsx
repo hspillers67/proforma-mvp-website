@@ -24,7 +24,7 @@ export default function SeasonalStrip() {
       <style>{`:root{--strip-h:3rem}`}</style>
       <a
         href={banner.href}
-        {...(isExternal ? { rel: "noopener" } : {})}
+        {...(isExternal ? { target: "_blank", rel: "noopener" } : {})}
         style={{ backgroundColor: banner.background, borderBottom: `2px solid ${banner.accent}` }}
         className="group flex h-12 items-center justify-center gap-2.5 px-4 text-white text-sm md:text-base font-display font-semibold transition-[filter] hover:brightness-110"
       >

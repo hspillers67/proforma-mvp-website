@@ -694,6 +694,32 @@ for (const ind of industries) {
   console.log("Pre-rendered /faq → dist/public/faq/index.html");
 }
 
+// ── About page prerendering ──────────────────────────────────────────────────
+{
+  const canonical = `${BASE_URL}/about`;
+  const metaDescription = "Meet Holly Spillers and Proforma MVP Marketing, a Katy, TX promotional products, branded apparel, company store and corporate gifting company serving Greater Houston.";
+  let html = buildHeadHtml({
+    pageTitle: "About Us | ProForma MVP Marketing, Katy TX",
+    metaDescription,
+    canonical,
+    ogImage: `${BASE_URL}/og-image.png`,
+    ogImageAlt: "ProForma MVP Marketing — Your Brand. Everywhere.",
+  });
+  html = injectJsonLd(html, [
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      name: "About Proforma MVP Marketing",
+      url: canonical,
+      description: metaDescription,
+      about: { "@id": BUSINESS_ID },
+    },
+  ]);
+  mkdirSync(join(distDir, "about"), { recursive: true });
+  writeFileSync(join(distDir, "about", "index.html"), withBody(html, "/about"));
+  console.log("Pre-rendered /about → dist/public/about/index.html");
+}
+
 // ── Homepage prerendering ────────────────────────────────────────────────────
 // Written last because every page above is built from the empty index.html.
 writeFileSync(join(distDir, "index.html"), withBody(baseHtml, "/"));
@@ -715,6 +741,7 @@ const pageSources = {
   "/": ["pages/Home.tsx"],
   "/testimonials": ["pages/TestimonialsPage.tsx", "components/Testimonials.tsx"],
   "/faq": ["pages/FAQPage.tsx"],
+  "/about": ["pages/AboutPage.tsx"],
   "/company-stores": ["pages/CompanyStores.tsx"],
   "/corporate-gifting": ["pages/CorporateGifting.tsx"],
   "/promotional-products": ["pages/PromotionalProducts.tsx"],
