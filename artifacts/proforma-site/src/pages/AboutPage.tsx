@@ -5,6 +5,8 @@ import logoHorizontalPath from "@/assets/optimized/logo-horizontal-160.webp";
 import logoHorizontal2xPath from "@/assets/optimized/logo-horizontal-320.webp";
 import ourAdvantage640 from "@/assets/optimized/our-advantage-640.webp";
 import ourAdvantage1080 from "@/assets/optimized/our-advantage-1080.webp";
+import holly480 from "@/assets/optimized/holly-spillers-480.webp";
+import holly960 from "@/assets/optimized/holly-spillers-960.webp";
 import SiteHeader from "@/components/SiteHeader";
 
 // Facts on this page are also read by AI assistants and search engines.
@@ -96,16 +98,31 @@ export default function AboutPage() {
         {/* Meet Holly */}
         <section className="py-20 md:py-28 bg-white">
           <div className="container mx-auto px-6">
-            <div className="max-w-3xl">
-              <div className="text-xs font-display font-semibold tracking-widest uppercase text-secondary mb-4">Meet the owner</div>
-              <h2 className="text-3xl md:text-4xl font-bold text-primary mb-6 leading-tight">Holly Spillers</h2>
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                Before starting Proforma MVP Marketing, Holly was a corporate marketing director. She knows what it's like
-                to be on the buying side: tight deadlines, brand standards that can't slip, and the pressure to get it right
-                the first time. She has been with Proforma for 15 years and runs the business with a simple philosophy:
-                build relationships, not just orders. Most of her clients are marketing managers who need a partner who
-                will plan ahead, tell them the truth about timelines and take the details off their plate.
-              </p>
+            <div className="grid grid-cols-1 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-10 md:gap-16 items-center max-w-5xl">
+              <div className="mx-auto w-full max-w-[280px] md:max-w-[420px]">
+                <img
+                  src={holly480}
+                  srcSet={`${holly480} 480w, ${holly960} 960w`}
+                  sizes="(min-width: 768px) 420px, 280px"
+                  width={480}
+                  height={593}
+                  alt="Holly Spillers, owner of Proforma MVP Marketing"
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-auto rounded-[2.5rem] shadow-[0_0_0_6px_rgba(156,0,87,0.06),0_12px_40px_rgba(156,0,87,0.18),0_24px_64px_rgba(156,0,87,0.10)]"
+                />
+              </div>
+              <div>
+                <div className="text-xs font-display font-semibold tracking-widest uppercase text-secondary mb-4">Meet the owner</div>
+                <h2 className="text-3xl md:text-4xl font-bold text-primary mb-6 leading-tight">Holly Spillers</h2>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  Before starting Proforma MVP Marketing, Holly was a corporate marketing director. She knows what it's like
+                  to be on the buying side: tight deadlines, brand standards that can't slip, and the pressure to get it right
+                  the first time. She has been with Proforma for 15 years and runs the business with a simple philosophy:
+                  build relationships, not just orders. Most of her clients are marketing managers who need a partner who
+                  will plan ahead, tell them the truth about timelines and take the details off their plate.
+                </p>
+              </div>
             </div>
           </div>
         </section>
