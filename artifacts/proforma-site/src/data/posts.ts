@@ -33,7 +33,7 @@ export interface Post {
   content: ContentBlock[];
 }
 
-export const posts: Post[] = ([
+const allPosts: Post[] = ([
   {
     slug: "promo-products-pro-vs-ordering-online",
     title: "Working With a Promo Products Pro vs. Ordering Online: Which Is Right for Your Next Order?",
@@ -796,6 +796,25 @@ export const posts: Post[] = ([
     ],
   },
 ] satisfies Post[]).sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+
+// ── Scheduled posts ──────────────────────────────────────────────────────────
+// A post with a future date stays hidden (no blog card, no page, no sitemap
+// entry) until that date arrives. __PUBLISH_DATE__ is set in vite.config.ts.
+
+/** "December 9, 2026" → "2026-12-09", without a timezone shift. */
+export function isoDate(dateStr: string): string {
+  const d = new Date(dateStr);
+  if (Number.isNaN(d.getTime())) throw new Error(`Blog post has an unreadable date: "${dateStr}"`);
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+
+export const posts: Post[] = allPosts.filter((p) => isoDate(p.date) <= __PUBLISH_DATE__);
+
+/** Dates (YYYY-MM-DD) of posts still waiting to go live, soonest first. */
+export const scheduledPostDates: string[] = [
+  ...new Set(allPosts.map((p) => isoDate(p.date)).filter((d) => d > __PUBLISH_DATE__)),
+].sort();
 
 export function getPost(slug: string): Post | undefined {
   return posts.find((p) => p.slug === slug);

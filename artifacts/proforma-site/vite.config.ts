@@ -9,8 +9,24 @@ const port = rawPort ? Number(rawPort) : 3000;
 
 const basePath = process.env.BASE_PATH ?? "/";
 
+// Scheduled blog posts: a post goes live once its date has arrived in Houston
+// time. The date is fixed when the site is built, and a Netlify scheduled
+// function (netlify/functions/publish-scheduled-posts.mjs) rebuilds the site
+// the morning a post is due. Deploy previews and branch deploys show every
+// post, so a scheduled post can be checked before it goes live.
+// PUBLISH_DATE=YYYY-MM-DD overrides the date, e.g. to test locally.
+const previewContexts = ["deploy-preview", "branch-deploy"];
+const publishDate =
+  process.env.PUBLISH_DATE ??
+  (previewContexts.includes(process.env.CONTEXT ?? "")
+    ? "9999-12-31"
+    : new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date()));
+
 export default defineConfig({
   base: basePath,
+  define: {
+    __PUBLISH_DATE__: JSON.stringify(publishDate),
+  },
   plugins: [
     react(),
     tailwindcss(),

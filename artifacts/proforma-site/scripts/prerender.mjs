@@ -113,7 +113,7 @@ writeFileSync(join(distDir, "404.html"), baseHtml);
 // before this script runs (see package.json "build"). Each page's real React
 // output is placed inside <div id="root">, and main.tsx hydrates it in the
 // browser, so visitors see exactly the same site as before.
-const { render, industries, industriesHub, posts } = await import(join(__dir, "..", "dist", "server", "entry-server.js"));
+const { render, industries, industriesHub, posts, scheduledPostDates } = await import(join(__dir, "..", "dist", "server", "entry-server.js"));
 
 function withBody(html, route) {
   const body = render(route);
@@ -292,6 +292,11 @@ function postFaqs(slug) {
 }
 
 for (const post of blogMeta) {
+  // Scheduled for a later date: no page until it goes live.
+  if (!posts.some((p) => p.slug === post.slug)) {
+    console.log(`Skipped /blog/${post.slug} (scheduled, not live yet)`);
+    continue;
+  }
   const canonical = `${BASE_URL}/blog/${post.slug}`;
   const ogImage = post.imageSrc ? resolveOgImage(post.imageSrc) : `${BASE_URL}/og-image.png`;
 
@@ -786,4 +791,10 @@ ${entries
 </urlset>`;
 
 writeFileSync(join(distDir, "sitemap.xml"), sitemap);
+
+// ── Scheduled posts ──────────────────────────────────────────────────────────
+// Dates only (no titles) of posts waiting to go live. The Netlify scheduled
+// function reads this each morning and rebuilds the site when one is due.
+writeFileSync(join(distDir, "scheduled-posts.json"), JSON.stringify({ dates: scheduledPostDates }));
+console.log(`Scheduled posts → dist/public/scheduled-posts.json (${scheduledPostDates.length ? scheduledPostDates.join(", ") : "none"})`);
 console.log(`Sitemap → dist/public/sitemap.xml (${allUrls.length} URLs, ${entries.filter((e) => e.lastmod).length} with dates)`);
