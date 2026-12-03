@@ -32,5 +32,6 @@ export function render(url: string): string {
 // Industry page copy, used by scripts/prerender.mjs for titles and schema.
 export { industries, industriesHub } from "./data/industries";
 
-// Blog posts, used by scripts/prerender.mjs for sitemap dates.
-export { posts } from "./data/posts";
+// Blog posts, used by scripts/prerender.mjs for sitemap dates and to skip
+// posts that are scheduled for a later date.
+export { posts, scheduledPostDates } from "./data/posts";

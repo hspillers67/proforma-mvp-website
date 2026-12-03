@@ -31,3 +31,20 @@ Blog banners (`src/data/posts.ts`, rendered full-width in `BlogPost.tsx` with
 `bannerAspect`) look soft on high-resolution screens below ~3,000px wide. If
 Holly supplies a new banner, check its width and tell her if a 4K export from AI
 Studio would be sharper. Compress it (JPEG q≈85 or WebP) before committing.
+
+## Scheduled blog posts
+
+A post in `src/data/posts.ts` with a future `date` stays hidden (no blog card,
+no page, no sitemap entry) until that date arrives in Houston time. To schedule
+a post, give it the go-live date (e.g. `"December 9, 2026"`), add its
+`blogMeta` entry in `scripts/prerender.mjs` as usual, and merge it any time
+before then.
+
+- `netlify/functions/publish-scheduled-posts.mjs` runs at ~5 a.m. Houston time,
+  reads `/scheduled-posts.json` from the live site, and calls the build hook in
+  the `BUILD_HOOK_URL` env var when a post is due.
+- Deploy previews and branch deploys show every post, scheduled or not, so the
+  post can be checked before merging.
+- Don't link to a scheduled post from live pages (other posts,
+  `industries.ts` related posts) until it's live, or the link will 404.
+- To test locally: `PUBLISH_DATE=2026-12-09 pnpm run build`.

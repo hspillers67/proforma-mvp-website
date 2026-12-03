@@ -9,6 +9,7 @@ import imgWorkwear from "@/assets/blog/is-your-workwear-keeping-up-with-your-wor
 import imgFallPromo from "@/assets/blog/fall-promo-ideas-that-fit-the-season.jpg";
 import imgFallApparel from "@/assets/blog/fall-corporate-apparel-in-houston.jpg";
 import imgUniquePromo from "@/assets/blog/unique-promotional-products.jpg";
+import imgFoodGifts from "@/assets/blog/branded-food-gifts-for-business.jpg";
 import imgDistributorVsOnline from "@/assets/blog/promo-distributor-vs-ordering-online.jpg";
 
 export type ContentBlock =
@@ -33,7 +34,71 @@ export interface Post {
   content: ContentBlock[];
 }
 
-export const posts: Post[] = ([
+const allPosts: Post[] = ([
+  {
+    slug: "branded-food-gifts-for-business",
+    title: "Why Branded Food Gifts Deserve a Bigger Piece of Your Marketing Budget",
+    excerpt: "Food rarely makes the promo shortlist, but 94% of recipients think more favorably of a brand after a food gift. Here's how to use branded food gifts, and packaging, to make your next campaign memorable.",
+    category: "Giveaway Strategy",
+    date: "December 9, 2026",
+    readTime: "4 min read",
+    image: imgFoodGifts,
+    bannerAspect: 1672 / 941,
+    content: [
+      { type: "paragraph", text: "Let's face it. It's hard to be disappointed when someone hands you chocolate." },
+      { type: "paragraph", text: "Yet, when businesses think about promotional products, food rarely makes the shortlist. We tend to think of drinkware, apparel, bags and tech accessories. All great options, but there's an entire category of branded merchandise that I think deserves a little more attention." },
+      { type: "paragraph", text: "According to the Advertising Specialty Institute (ASI) Ad Impressions Study, **94% of recipients have a more favorable impression of an advertiser after receiving a promotional food gift.**" },
+      { type: "paragraph", text: "That's a pretty compelling reason to rethink your next marketing campaign." },
+      { type: "heading", level: 2, text: "It's About More Than the Food" },
+      { type: "paragraph", text: "One of the things I love about promotional products is their ability to engage our senses in ways that digital advertising simply can't." },
+      { type: "paragraph", text: "A soft blanket, a beautifully printed notebook or a branded speaker each offers a different sensory experience. Food adds another dimension: taste." },
+      { type: "paragraph", text: "But the real opportunity isn't necessarily in the food itself. It's in how you present it, the message you deliver with it and the experience you create around it." },
+      { type: "paragraph", text: "A chocolate bar is nice. A chocolate bar with custom packaging, a clever message and a QR code leading to something unexpected? Now you're doing something interesting." },
+      { type: "heading", level: 2, text: "Think Beyond the Traditional Gift Basket" },
+      { type: "paragraph", text: "If your idea of [corporate food gifts](/corporate-gifting) is a basket of crackers, cheese and summer sausage, you're missing out on some incredibly creative options." },
+      { type: "paragraph", text: "Here are just a few ways to incorporate branded food into your marketing efforts:" },
+      { type: "list", items: [
+        "**[Trade shows](/trade-show-products):** Custom-wrapped chocolates, cookies or mints with a QR code directing attendees to a landing page.",
+        "**Employee appreciation:** Personalized chocolate bars with a thoughtful message recognizing your team's contributions.",
+        "**[New employee onboarding](/blog/make-onboarding-unforgettable):** A branded mug paired with gourmet coffee or hot chocolate.",
+        "**Sales prospecting:** A small box of premium chocolates with a clever message that helps you stand out from the competition.",
+        "**Corporate events:** Custom-packaged snacks that tie into your event's theme.",
+        "**Client appreciation:** Gourmet popcorn, artisan chocolates or premium snack assortments delivered in beautifully branded packaging.",
+      ]},
+      { type: "paragraph", text: "Food can be the entire gift or simply the finishing touch that makes a larger gift more memorable." },
+      { type: "heading", level: 2, text: "Don't Underestimate the Power of Packaging" },
+      { type: "paragraph", text: "This is where things get fun from a marketing perspective." },
+      { type: "paragraph", text: "Today's promotional food options go well beyond putting a logo on a standard box. Full-color wrappers, custom-shaped chocolates, branded gift boxes and greeting cards with built-in chocolate bars are all possibilities." },
+      { type: "paragraph", text: "And unlike purchasing a gift from a traditional food retailer, working with a promotional products partner gives you the opportunity to make the entire experience an extension of your brand." },
+      { type: "paragraph", text: "You can incorporate your brand colors, campaign messaging, photography and even interactive elements." },
+      { type: "paragraph", text: "I'd much rather see a company invest in a smaller, thoughtfully packaged gift than spend more money on a generic gift that could have come from anyone." },
+      { type: "heading", level: 2, text: "But Won't They Just Eat It?" },
+      { type: "paragraph", text: "Yes. That's kind of the point." },
+      { type: "paragraph", text: "One of the arguments against food as a promotional product is that it doesn't have the longevity of a tumbler or a tote bag." },
+      { type: "paragraph", text: "Fair enough." },
+      { type: "paragraph", text: "But not every promotional product needs to sit on someone's desk for three years to be effective. Sometimes the objective is to create a positive interaction, generate goodwill or give someone a reason to engage with your brand." },
+      { type: "paragraph", text: "And if that box of chocolates gets shared around the office? Even better. Your brand just reached more people than you originally intended." },
+      { type: "paragraph", text: "Of course, pairing food with a reusable branded product gives you the best of both worlds: immediate enjoyment and long-term brand exposure." },
+      { type: "heading", level: 2, text: "A Few Practical Considerations" },
+      { type: "paragraph", text: "As with any promotional product, a little planning goes a long way. When selecting corporate food gifts, consider:" },
+      { type: "list", items: [
+        "Food allergies and dietary restrictions.",
+        "Shelf life and storage requirements.",
+        "Shipping temperatures, particularly during the warmer months.",
+        "Delivery timing and freshness.",
+        "Whether the gift will be enjoyed individually or shared with an entire team.",
+      ]},
+      { type: "paragraph", text: "And here in Texas, shipping chocolate in August requires a bit more thought than shipping it in December." },
+      { type: "paragraph", text: "These are all things your promotional products partner should help you navigate." },
+      { type: "heading", level: 2, text: "Good Marketing Doesn't Have to Be Complicated" },
+      { type: "paragraph", text: "Sometimes we get so caught up in finding the latest gadget or the most innovative promotional product that we overlook the simple things people genuinely enjoy." },
+      { type: "paragraph", text: "Branded food gifts are versatile, customizable and available at a variety of price points. They work for everything from small prospecting campaigns to large-scale employee appreciation programs." },
+      { type: "paragraph", text: "The key is to be intentional about the experience you're creating, rather than simply putting your logo on something." },
+      { type: "paragraph", text: "At Proforma MVP Marketing, we can help you explore creative corporate food gifts, custom packaging and branded gift combinations that align with your marketing objectives and budget." },
+      { type: "paragraph", text: "Have a campaign coming up? Let's find something worth sinking your teeth into." },
+      { type: "paragraph", text: "Source: ASI Ad Impressions Study, as reported in Print & Promo Marketing, November 2026." },
+    ],
+  },
   {
     slug: "promo-products-pro-vs-ordering-online",
     title: "Working With a Promo Products Pro vs. Ordering Online: Which Is Right for Your Next Order?",
@@ -796,6 +861,25 @@ export const posts: Post[] = ([
     ],
   },
 ] satisfies Post[]).sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+
+// ── Scheduled posts ──────────────────────────────────────────────────────────
+// A post with a future date stays hidden (no blog card, no page, no sitemap
+// entry) until that date arrives. __PUBLISH_DATE__ is set in vite.config.ts.
+
+/** "December 9, 2026" → "2026-12-09", without a timezone shift. */
+export function isoDate(dateStr: string): string {
+  const d = new Date(dateStr);
+  if (Number.isNaN(d.getTime())) throw new Error(`Blog post has an unreadable date: "${dateStr}"`);
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+
+export const posts: Post[] = allPosts.filter((p) => isoDate(p.date) <= __PUBLISH_DATE__);
+
+/** Dates (YYYY-MM-DD) of posts still waiting to go live, soonest first. */
+export const scheduledPostDates: string[] = [
+  ...new Set(allPosts.map((p) => isoDate(p.date)).filter((d) => d > __PUBLISH_DATE__)),
+].sort();
 
 export function getPost(slug: string): Post | undefined {
   return posts.find((p) => p.slug === slug);
