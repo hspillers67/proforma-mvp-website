@@ -24,7 +24,8 @@ function Inline({ text }: { text: string }) {
           );
         }
         const bold = part.match(/^\*\*([^*]+)\*\*$/);
-        if (bold) return <strong key={i} className="font-semibold text-primary">{bold[1]}</strong>;
+        // Bold text may contain a link, e.g. **[Trade shows](/trade-show-products):**
+        if (bold) return <strong key={i} className="font-semibold text-primary"><Inline text={bold[1]} /></strong>;
         return part;
       })}
     </>

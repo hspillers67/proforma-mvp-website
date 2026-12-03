@@ -188,6 +188,13 @@ function escapeAttr(str) {
 
 const blogMeta = [
   {
+    slug: "branded-food-gifts-for-business",
+    pageTitle: "Branded Food Gifts: An Overlooked Marketing Opportunity | ProForma MVP Marketing",
+    metaDescription: "Discover how branded food gifts, custom packaging and edible promotional products can make your corporate gifting and marketing campaigns more memorable.",
+    imageSrc: "src/assets/blog/branded-food-gifts-for-business.jpg",
+    imageAlt: "Branded food gift set in burgundy and gold: a kraft gift box with ribbon, a wrapped chocolate bar, a pouch of candied nuts, cookies, chocolates and a tent card, with the headline Good Marketing Tastes Better",
+  },
+  {
     slug: "planning-your-2027-promotional-products-budget",
     pageTitle: "Plan Your 2027 Promotional Products Budget | ProForma MVP Marketing",
     metaDescription: "A practical guide to planning your 2027 promotional products budget: start from this year's spend, map the calendar by quarter, and avoid rush fees.",
