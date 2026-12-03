@@ -8,7 +8,7 @@ import imgSmarterBuying from "@/assets/blog/smarter-promotional-products-houston
 import imgWorkwear from "@/assets/blog/is-your-workwear-keeping-up-with-your-workplace.png";
 import imgFallPromo from "@/assets/blog/fall-promo-ideas-that-fit-the-season.jpg";
 import imgFallApparel from "@/assets/blog/fall-corporate-apparel-in-houston.jpg";
-import imgUniquePromo from "@/assets/blog/unique-promotional-products.jpg";
+import imgUniquePromo from "@/assets/blog/unique-promotional-products-eco-essentials.jpg";
 import imgFoodGifts from "@/assets/blog/branded-food-gifts-for-business.jpg";
 import imgDistributorVsOnline from "@/assets/blog/promo-distributor-vs-ordering-online.jpg";
 
@@ -708,7 +708,7 @@ const allPosts: Post[] = ([
     date: "October 26, 2026",
     readTime: "5 min read",
     image: imgUniquePromo,
-    bannerAspect: 21 / 8,
+    bannerAspect: 1672 / 941,
     content: [
       { type: "heading", level: 2, text: "Standing Out from the Crowd" },
       { type: "paragraph", text: "You\u2019ve probably left a [trade show](/trade-show-products) with a bag full of branded pens, stress balls, and brochures. But a few weeks later, which company names could you still remember?" },
