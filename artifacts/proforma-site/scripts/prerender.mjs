@@ -268,8 +268,8 @@ const blogMeta = [
     slug: "unique-promotional-products-competitors-arent-using",
     pageTitle: "Unique Promotional Products Your Competitors Aren't Using | ProForma MVP Marketing",
     metaDescription: "Skip the forgettable pens and stress balls. Eight unique promotional product ideas, from tech kits to puzzles, that people actually keep.",
-    imageSrc: "src/assets/blog/unique-promotional-products.jpg",
-    imageAlt: "Unique promotional products on a wooden table, including a tech pouch, watercolor set, sewing kit, seed packet, bottle sling, wooden puzzle, collapsible pet bowl, and kitchen timer with a QR code tag",
+    imageSrc: "src/assets/blog/unique-promotional-products-eco-essentials.jpg",
+    imageAlt: "Navy-branded promotional products on a sunny wooden desk: a tech pouch, watercolor set, sewing kit, seed paper card, potted seedling, bottle sling, wooden puzzle cube and collapsible pet bowl",
   },
   {
     slug: "promo-products-pro-vs-ordering-online",
