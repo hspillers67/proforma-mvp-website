@@ -26,13 +26,13 @@ export interface SeasonalBanner {
 
 export const seasonalBanners: SeasonalBanner[] = [
   {
-    start: "2026-11-01",
-    end: "2026-12-15",
-    message: "Free shipping on nearly the entire line of our favorite holiday food gifts",
-    shortMessage: "Free shipping on holiday food gifts",
-    linkText: "Shop gourmet gifts",
-    // Maple Ridge holiday food gifts collection (ESP / mypromooffice)
-    href: "https://portal.mypromooffice.com/collections/3c4309c7-d27e-4611-bfbb-577b78b12379?accessCode=87864cf99de34d31b26edef22d67f0a3",
+    start: "2026-12-01",
+    end: "2026-12-31",
+    message: "Holiday gifting made easy",
+    shortMessage: "View our 2026 Holiday Gift Catalog",
+    linkText: "View our 2026 Holiday Gift Catalog",
+    // Maple Ridge Farms 2026 holiday lookbook (unbranded supplier catalog)
+    href: "https://viewer.zoomcats.com/mrf-holiday-lookbook-2026-unbranded/page/1",
     background: "#0F4D32", // evergreen
     accent: "#F2C75C", // warm gold
   },
