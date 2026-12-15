@@ -50,7 +50,7 @@ const quickFacts: { label: string; value: ReactNode }[] = [
       "Company stores, branded apparel and uniforms, promotional products, corporate gifting, trade show displays and giveaways, print and packaging, awards and recognition",
   },
   { label: "Phone", value: <a href="tel:+12818313527" className="text-secondary hover:underline">281.831.3527</a> },
-  { label: "Email", value: <a href="mailto:info@proformamvpmarketing.com" className="text-secondary hover:underline">info@proformamvpmarketing.com</a> },
+  { label: "Email", value: <a href="mailto:info.mvp@proforma.com" className="text-secondary hover:underline">info.mvp@proforma.com</a> },
   { label: "Google rating", value: <>5.0 from 19 reviews (as of {LAST_UPDATED}) · <a href="/testimonials" className="text-secondary hover:underline">Read reviews</a></> },
 ];
 
