@@ -172,7 +172,7 @@ export default function PromotionalProducts() {
           <div className="container mx-auto px-6 max-w-4xl">
             <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">Areas We Serve</h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              We're based in Katy, Texas, and work with businesses all over Greater Houston. Your order can ship anywhere in the country.
+              We're based in Katy, Texas, and work with businesses all over Greater Houston.
             </p>
             <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-x-6 gap-y-3">
               {serviceAreas.map((area) => (
