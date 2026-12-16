@@ -35,3 +35,6 @@ export { industries, industriesHub } from "./data/industries";
 // Blog posts, used by scripts/prerender.mjs for sitemap dates and to skip
 // posts that are scheduled for a later date.
 export { posts, scheduledPostDates } from "./data/posts";
+
+// Promotional Products FAQs, used by scripts/prerender.mjs for FAQPage schema.
+export { promoFaqs } from "./data/promotionalProducts";

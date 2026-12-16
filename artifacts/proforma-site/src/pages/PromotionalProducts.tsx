@@ -1,9 +1,10 @@
 import { Link } from "wouter";
-import { ArrowRight, ChevronDown } from "lucide-react";
+import { ArrowRight, MapPin } from "lucide-react";
 import logoHorizontalPath from "@/assets/optimized/logo-horizontal-160.webp";
 import logoHorizontal2xPath from "@/assets/optimized/logo-horizontal-320.webp";
 import SiteHeader from "@/components/SiteHeader";
 import promoCollageImg from "@/assets/promo-products-collage.png";
+import { productTypes, serviceAreas, promoFaqs } from "@/data/promotionalProducts";
 
 const useCases = [
   {
@@ -86,15 +87,43 @@ export default function PromotionalProducts() {
           </div>
         </section>
 
-        {/* What We Help You With */}
+        {/* Product types */}
         <section className="py-8 md:py-12 bg-white">
           <div className="container mx-auto px-6">
-            <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8 max-w-4xl mx-auto">What We Help You With</h2>
+            <div className="max-w-5xl mx-auto">
+              <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">Promotional Products We Source</h2>
+              <p className="text-lg text-muted-foreground leading-relaxed mb-8">
+                Proforma MVP Marketing supplies branded promotional products to businesses across Katy and Greater Houston. These are the categories clients can order from us.
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-7">
+                {productTypes.map((item) => (
+                  <div key={item.title} className="border-l-2 border-secondary pl-5">
+                    <h3 className="font-display font-semibold text-primary text-lg mb-1">
+                      {item.href ? (
+                        <Link href={item.href} className="underline decoration-secondary/40 underline-offset-4 hover:text-secondary transition-colors">
+                          {item.title}
+                        </Link>
+                      ) : (
+                        item.title
+                      )}
+                    </h3>
+                    <p className="text-muted-foreground leading-relaxed">{item.description}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* What We Help You With */}
+        <section className="py-8 md:py-12 bg-muted/30">
+          <div className="container mx-auto px-6">
+            <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8 max-w-5xl mx-auto">What We Help You With</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
               {useCases.map((item) => (
                 <div
                   key={item.title}
-                  className="bg-muted/30 border border-border rounded-xl px-7 py-6 hover:shadow-md transition-shadow"
+                  className="bg-white border border-border rounded-xl px-7 py-6 hover:shadow-md transition-shadow"
                 >
                   <h3 className="font-display font-semibold text-primary text-lg mb-2">
                     {item.href ? (
@@ -113,20 +142,20 @@ export default function PromotionalProducts() {
         </section>
 
         {/* How It Works */}
-        <section className="py-8 md:py-12 bg-muted/30">
+        <section className="py-8 md:py-12 bg-white">
           <div className="container mx-auto px-6 max-w-4xl">
             <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8">How It Works</h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
               You don't need to spend hours browsing a catalog. Tell us your budget, your audience, and your timeline — we'll bring you curated options that make sense. We handle everything from artwork approval through delivery.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Most standard orders ship in 7–14 business days. Rush options are available. Minimums vary by product, typically 12–50 pieces. We'll always tell you upfront.
+              Most standard orders take 7–14 business days after artwork approval. Rush options are available. Minimums vary by product, typically 12–50 pieces. We'll always tell you upfront.
             </p>
           </div>
         </section>
 
         {/* Why Work With Us */}
-        <section className="py-8 md:py-12 bg-white">
+        <section className="py-8 md:py-12 bg-muted/30">
           <div className="container mx-auto px-6 max-w-4xl">
             <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8">Why Work With Us</h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
@@ -135,9 +164,48 @@ export default function PromotionalProducts() {
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
               Backed by Proforma's $650M in buying power and deep supplier relationships, we can source virtually anything — and get it right the first time.
             </p>
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              Based in Katy, Texas — serving Houston-area businesses and clients nationwide.
+          </div>
+        </section>
+
+        {/* Areas served */}
+        <section className="py-8 md:py-12 bg-white">
+          <div className="container mx-auto px-6 max-w-4xl">
+            <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">Areas We Serve</h2>
+            <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+              We're based in Katy, Texas, and work with businesses all over Greater Houston.
             </p>
+            <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-x-6 gap-y-3">
+              {serviceAreas.map((area) => (
+                <li key={area} className="flex items-center gap-2 text-primary font-medium">
+                  <MapPin className="w-4 h-4 text-secondary shrink-0" aria-hidden="true" />
+                  {area}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section className="py-8 md:py-12 bg-muted/30">
+          <div className="container mx-auto px-6 max-w-4xl">
+            <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8">Frequently Asked Questions</h2>
+            <div className="space-y-8">
+              {promoFaqs.map(({ q, a, link }) => (
+                <div key={q} className="border-b border-border pb-8 last:border-0 last:pb-0">
+                  <h3 className="text-lg font-semibold text-primary mb-2">{q}</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {a}
+                    {link && (
+                      <>
+                        {" "}
+                        {link.text}{" "}
+                        <Link href={link.href} className="text-secondary font-semibold hover:underline">{link.label}</Link>.
+                      </>
+                    )}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
 
