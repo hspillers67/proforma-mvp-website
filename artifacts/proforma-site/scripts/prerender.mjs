@@ -444,7 +444,7 @@ const capabilityPages = [
   {
     route: "promotional-products",
     pageTitle: "Promotional Products in Houston & Katy, TX | ProForma MVP Marketing",
-    metaDescription: "Branded drinkware, bags, apparel, tech, and gifts for businesses in Houston, Katy, the Energy Corridor, and Sugar Land. See typical pricing, minimums, and timing.",
+    metaDescription: "Branded drinkware, bags, apparel, tech, and gifts for businesses in Houston, Katy, the Energy Corridor, and Sugar Land. See product types, minimums, and timing.",
     imageSrc: "src/assets/promo-products-collage.png",
     imageAlt: "Promotional products — drinkware, bags, headwear, apparel and more",
     serviceName: "Promotional Products",

@@ -52,8 +52,8 @@ export const promoFaqs: PromoFaq[] = [
   },
   {
     q: "How much do promotional products cost?",
-    a: "It depends on the item, the quantity, and how it's decorated. As a rough guide, bags and totes run $1 to $15 each, drinkware $2 to $25, tech accessories $3 to $30, and branded apparel $5 to $40. Ordering more usually lowers the price per piece. Setup, rush, and shipping charges can add to the total.",
-    link: { text: "For a fuller breakdown, read", label: "The Real Cost of Promotional Products", href: "/blog/real-cost-of-promotional-products" },
+    a: "It depends on the item, the quantity, and how it's decorated. Ordering more usually lowers the price per piece. Give us a budget, even a rough one, and we'll show you what it can get you.",
+    link: { text: "For typical price ranges, read", label: "The Real Cost of Promotional Products", href: "/blog/real-cost-of-promotional-products" },
   },
   {
     q: "What's the minimum order?",
