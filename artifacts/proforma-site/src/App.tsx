@@ -10,6 +10,7 @@ import Blog from "@/pages/Blog";
 import BlogPost from "@/pages/BlogPost";
 import TestimonialsPage from "@/pages/TestimonialsPage";
 import FAQPage from "@/pages/FAQPage";
+import AboutPage from "@/pages/AboutPage";
 import PromotionalProducts from "@/pages/PromotionalProducts";
 import CompanyStores from "@/pages/CompanyStores";
 import BrandedApparel from "@/pages/BrandedApparel";
@@ -30,6 +31,7 @@ function Router() {
       <Route path="/blog/:slug" component={BlogPost} />
       <Route path="/testimonials" component={TestimonialsPage} />
       <Route path="/faq" component={FAQPage} />
+      <Route path="/about" component={AboutPage} />
       <Route path="/promotional-products" component={PromotionalProducts} />
       <Route path="/company-stores" component={CompanyStores} />
       <Route path="/branded-apparel" component={BrandedApparel} />

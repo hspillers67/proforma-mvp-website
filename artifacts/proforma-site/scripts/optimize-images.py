@@ -33,6 +33,8 @@ IMAGES = [
     (ASSETS / "print-signage.jpg", "print-signage", [480, 960]),
     (ASSETS / "recognition-incentives.png", "recognition-incentives", [480, 960]),
     (ASSETS / "our-advantage.jpg", "our-advantage", [640, 1080]),
+    # Owner headshot on the About page, shown up to ~420px wide.
+    (ASSETS / "holly-spillers.jpg", "holly-spillers", [480, 960]),
     # Logos: 1x and 2x of their on-screen size (used with srcSet "1x, 2x").
     (ASSETS / "logo-horizontal.png", "logo-horizontal", [160, 320]),  # 32-48px tall
     (ASSETS / "logo-white.png", "logo-white", [90, 180, 480]),  # 40-56px tall; 480 for big placeholders

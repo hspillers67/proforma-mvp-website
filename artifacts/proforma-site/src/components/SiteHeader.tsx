@@ -13,6 +13,7 @@ type Page =
   | "industries"
   | "testimonials"
   | "faq"
+  | "about"
   | "other";
 
 interface SiteHeaderProps {
@@ -112,7 +113,7 @@ export default function SiteHeader({ currentPage = "other" }: SiteHeaderProps) {
               </div>
             </div>
 
-            <a href="/#process" className={`text-sm xl:text-base font-display font-medium whitespace-nowrap ${defaultCls}`}>Process</a>
+            <Link href="/about" className={`text-sm xl:text-base font-display font-medium whitespace-nowrap ${currentPage === "about" ? activeCls : defaultCls}`}>About</Link>
             <Link href="/blog" className={`text-sm xl:text-base font-display font-medium whitespace-nowrap ${currentPage === "blog" ? activeCls : defaultCls}`}>Blog</Link>
             <Link href="/testimonials" className={`text-sm xl:text-base font-display font-medium whitespace-nowrap ${currentPage === "testimonials" ? activeCls : defaultCls}`}>Testimonials</Link>
             <Link href="/faq" className={`text-sm xl:text-base font-display font-medium whitespace-nowrap ${currentPage === "faq" ? activeCls : defaultCls}`}>FAQ</Link>
@@ -195,8 +196,8 @@ export default function SiteHeader({ currentPage = "other" }: SiteHeaderProps) {
             </div>
           )}
 
-          <a href="/#process" onClick={close} className="flex items-center h-12 text-base font-display font-semibold text-white/90 hover:text-white transition-colors border-b border-white/10">
-            Process
+          <a href="/about" onClick={close} className="flex items-center h-12 text-base font-display font-semibold text-white/90 hover:text-white transition-colors border-b border-white/10">
+            About
           </a>
           <a href="/blog" onClick={close} className="flex items-center h-12 text-base font-display font-semibold text-white/90 hover:text-white transition-colors border-b border-white/10">
             Blog

@@ -23,34 +23,9 @@ import printSignage480 from "@/assets/optimized/print-signage-480.webp";
 import printSignage640 from "@/assets/optimized/print-signage-640.webp";
 import recognition480 from "@/assets/optimized/recognition-incentives-480.webp";
 import recognition640 from "@/assets/optimized/recognition-incentives-640.webp";
-import ourAdvantage640 from "@/assets/optimized/our-advantage-640.webp";
-import ourAdvantage1080 from "@/assets/optimized/our-advantage-1080.webp";
 
 /** Capability cards: 1 col on mobile, 2 on tablet, 3 on desktop. */
 const CARD_SIZES = "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw";
-
-const advantagePoints = [
-  {
-    title: "The Power of Proforma",
-    text: "You get one responsive local contact backed by the buying power and supplier network of Proforma.",
-  },
-  {
-    title: "Built on Real Experience",
-    text: "As a former marketing director, our founder understands deadlines, brand standards, and the pressure to make the right choice the first time. We are proudly based in Katy and serve clients all across the Greater Houston area, Texas, and beyond.",
-  },
-  {
-    title: "Strategic Sourcing",
-    text: "We don't just send you a catalog of 10,000 items. We curate specific, high-impact products that align with your brand strategy and budget.",
-  },
-  {
-    title: "Flawless Execution",
-    text: "From vectorizing artwork to managing complex global shipping logistics, we handle the details so you can focus on your campaign.",
-  },
-  {
-    title: "Proactive Timeline Management",
-    text: "We plan ahead, track every milestone, and keep you informed from order to delivery. If a deadline isn't realistic, we'll tell you upfront and help determine the best path forward.",
-  },
-];
 
 export default function Home() {
   useEffect(() => {
@@ -267,70 +242,6 @@ export default function Home() {
           </div>
         </section>
 
-
-        {/* Why Work With Us — merged "Not just another vendor" + "Our Advantage" */}
-        <section id="process" className="py-24 md:py-32 bg-background">
-          <div className="max-w-screen-2xl mx-auto px-8">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
-              <motion.div
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5 }}
-              >
-                <div className="text-xs font-display font-semibold tracking-widest uppercase text-secondary mb-4">Not just another vendor</div>
-                <h2 className="text-3xl md:text-5xl font-bold text-primary mb-6 leading-tight">
-                  Why Houston-area businesses work with us.
-                </h2>
-                <p className="text-lg text-muted-foreground leading-relaxed mb-10">
-                  We operate as an extension of your marketing team. No more chasing down proofs, worrying about color matching, or stressing about delivery dates.
-                </p>
-                <div className="space-y-6">
-                  {advantagePoints.map((point, i) => (
-                    <div key={point.title} className="flex items-start gap-4">
-                      <div className="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center shrink-0 mt-1">
-                        <span className="text-secondary font-bold text-sm">{String(i + 1).padStart(2, "0")}</span>
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-primary mb-1">{point.title}</h3>
-                        <p className="text-muted-foreground leading-relaxed">{point.text}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-                <div className="mt-10">
-                  <a
-                    href="#contact"
-                    className="inline-flex h-12 items-center justify-center rounded-md bg-secondary px-8 text-sm font-display font-semibold text-white shadow-lg transition-transform hover:scale-105 hover:bg-secondary/90"
-                  >
-                    Let's Talk
-                    <ArrowRight className="ml-2 w-4 h-4" />
-                  </a>
-                </div>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, x: 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: 0.1 }}
-                className="rounded-2xl overflow-hidden ring-2 ring-secondary/30 shadow-[0_0_0_6px_rgba(156,0,87,0.08),0_12px_40px_rgba(156,0,87,0.30),0_24px_64px_rgba(156,0,87,0.18)]"
-              >
-                <div className="aspect-[4/5] w-full overflow-hidden">
-                  <img
-                    src={ourAdvantage640}
-                    srcSet={`${ourAdvantage640} 640w, ${ourAdvantage1080} 1080w`}
-                    sizes="(min-width: 768px) 50vw, 100vw"
-                    alt="Proforma branded promotional products on the beach"
-                    loading="lazy"
-                    decoding="async"
-                    className="w-full h-full object-cover object-center"
-                  />
-                </div>
-              </motion.div>
-            </div>
-          </div>
-        </section>
 
         {/* Testimonials Section */}
         <Testimonials limit={3} showAllLink />
